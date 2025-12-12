@@ -1,0 +1,111 @@
+/* === Estilo General === */
+body {
+    background: #ffeef7; /* fondo rosado suave */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+
+    /* Centrar contenido */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* === Tarjeta de Perfil === */
+.tarjeta-perfil {
+    width: 260px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    position: relative;
+}
+
+/* === Avatar === */
+.avatar-contenedor {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* Aro rosado más visible */
+.aro-rosado {
+    position: absolute;
+    width: 155px;
+    height: 155px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(255,150,200,0.7),
+        rgba(255,150,200,0.25) 40%,
+        rgba(255,150,200,0) 70%
+    );
+
+    z-index: 1;
+}
+
+/* Imagen Avatar */
+.avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    z-index: 2;
+    position: relative;
+}
+
+/* === Punto verde (online) — único y correcto === */
+.badge-online {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: #4cd964;
+    border-radius: 50%;
+    border: 2px solid #fff;
+
+    /* Posición: parte inferior derecha del avatar */
+    bottom: 0;
+    right: 0;
+
+    z-index: 3;
+}
+
+/* === Información del Usuario === */
+.info-usuario h2 {
+    font-size: 18px;
+    color: #d34d8e;
+    margin: 12px 0 5px;
+}
+
+.info-usuario p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 0;
+}
+
+/* === Botones === */
+.acciones {
+    margin-top: 15px;
+}
+
+.acciones span {
+    display: inline-block;
+    background: #ffd3e6;
+    padding: 7px 14px;
+    margin: 4px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #8a2d56;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.acciones span:hover {
+    background: #ffbdd9;
+}
